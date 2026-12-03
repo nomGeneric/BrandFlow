@@ -1,0 +1,620 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080B0F">
+  <meta name="description" content="Brand Flow, estudio creativo y tecnológico.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
+  <title>Inicio | Brand Flow</title>
+  <link rel="stylesheet" href="assets/css/fonts.css">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/instalacion.js" defer></script>
+  <script src="assets/js/registro-sw.js" defer></script>
+  <script src="assets/js/push.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+  <script src="assets/js/contacto.js" defer></script>
+  <script src="assets/js/db.js" defer></script>
+  <script src="assets/js/sync.js" defer></script>
+  <script src="assets/js/cotizador.js" defer></script>
+  <script src="assets/js/splash.js" defer></script>
+</head>
+
+<body>
+  <!-- Splash Screen - Digital Pulse -->
+  <div id="splashScreen" class="splash-screen" aria-hidden="true" hidden>
+    <div class="splash-anillo"></div>
+    <div class="splash-anillo splash-anillo-exterior"></div>
+    <div class="splash-marca">
+      <img class="splash-logo" src="assets/icons/icon-512.png" alt="">
+    </div>
+    <p class="splash-subtitulo">
+      CREATIVE & TECH STUDIO
+    </p>
+  </div>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <!-- App Shell: estructura compartida por todas las vistas. -->
+  <header class="encabezado">
+    <div class="contenedor barra">
+      <a class="marca" href="#/inicio" aria-label="Brand Flow, inicio"><img class="marca-logo"
+          src="assets/img/logo-horizontal.svg" alt="Brand Flow"></a>
+      <button class="menu-boton" id="menuBoton" type="button" aria-controls="navegacion" aria-expanded="false"
+        aria-label="Abrir menú"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor"
+          stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path class="menu-lineas" d="M4 6h16M4 12h16M4 18h16" />
+          <path class="menu-cerrar" d="m6 6 12 12M18 6 6 18" />
+        </svg></button>
+      <nav id="navegacion" class="navegacion" aria-label="Navegación principal">
+        <a href="#/inicio" data-route="inicio" aria-current="page">Inicio</a>
+        <a href="#/servicios" data-route="servicios">Servicios</a>
+        <a href="#/portafolio" data-route="portafolio">Portafolio</a>
+        <a href="#/nosotros" data-route="nosotros">¿Quiénes somos?</a>
+        <a href="#/contacto" data-route="contacto">Contáctanos</a>
+        <a class="boton boton-primario" href="#/cotizador" data-route="cotizador">Solicita una cotización</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor contenido" id="contenido" tabindex="-1">
+    <!-- Marcadores de desarrollo. Las vistas completas se harán en sus bloques. -->
+    <section data-view="inicio" class="inicio">
+      <!-- Hero: fondo Aurora estático de ancho completo. -->
+      <div class="hero-inicio">
+        <div class="hero-texto">
+          <p class="etiqueta">AGENCIA DIGITAL</p>
+          <h1>Ideas que fluyen.<br><span>Marcas que crecen.</span></h1>
+          <p>Transformamos ideas en soluciones digitales creativas y efectivas para hacer crecer tu negocio.</p>
+          <div class="hero-acciones">
+            <a class="boton boton-primario" href="#/servicios">Conoce nuestros servicios <span
+                aria-hidden="true">→</span></a>
+            <a class="boton boton-secundario" href="#/portafolio">Ver portafolio</a>
+          </div>
+        </div>
+        <!-- Elemento decorativo - Aurora Immersive -->
+        <svg class="hero-lineas" viewBox="0 0 420 224" preserveAspectRatio="xMidYMid slice" aria-hidden="true"
+          focusable="false">
+          <g fill="none" stroke-width="1.7" opacity="0.4">
+            <path d="M210 225 Q255 30 430 65" stroke="#2DD4A3" />
+            <path d="M210 232 Q264 37 430 74" stroke="#865DFF" />
+            <path d="M210 239 Q273 44 430 83" stroke="#865DFF" />
+            <path d="M210 246 Q282 51 430 92" stroke="#865DFF" />
+            <path d="M210 253 Q291 58 430 101" stroke="#2DD4A3" />
+            <path d="M210 260 Q300 65 430 110" stroke="#865DFF" />
+            <path d="M210 267 Q309 72 430 119" stroke="#865DFF" />
+            <path d="M210 274 Q318 79 430 128" stroke="#865DFF" />
+            <path d="M210 281 Q327 86 430 137" stroke="#2DD4A3" />
+          </g>
+        </svg>
+      </div>
+      <section class="inicio-bloque" aria-labelledby="inicio-servicios">
+        <h2 class="titulo-seccion centrado" id="inicio-servicios">¿Qué podemos hacer por ti?</h2>
+        <div class="resumen-servicios">
+          <article class="servicio-resumen">
+            <img class="icono-servicio" src="assets/svg/target.svg" alt="" width="32" height="32">
+            <h3>Consultoría digital</h3>
+            <p>Orientamos tu estrategia digital para alcanzar tus objetivos.</p>
+          </article>
+          <article class="servicio-resumen">
+            <img class="icono-servicio" src="assets/svg/code-xml.svg" alt="" width="32" height="32">
+            <h3>Desarrollo web</h3>
+            <p>Creamos sitios web y PWAs adaptados a tu negocio.</p>
+          </article>
+          <article class="servicio-resumen">
+            <img class="icono-servicio" src="assets/svg/chart-no-axes-combined.svg" alt="" width="32" height="32">
+            <h3>Analítica de datos y diseño de dashboards</h3>
+            <p>Convertimos datos en información para tomar mejores decisiones.</p>
+          </article>
+          <article class="servicio-resumen">
+            <img class="icono-servicio" src="assets/svg/fingerprint-pattern.svg" alt="" width="32" height="32">
+            <h3>Diseño de marca</h3>
+            <p>Creamos identidades visuales que distinguen tu marca.</p>
+          </article>
+        </div>
+        <div class="servicios-ver-todos">
+          <a class="boton boton-secundario" href="#/servicios">Ver todos los servicios <span
+              aria-hidden="true">→</span></a>
+        </div>
+      </section>
+      <section class="inicio-bloque" aria-labelledby="inicio-proyectos">
+        <div class="titulo-fila">
+          <h2 class="titulo-seccion" id="inicio-proyectos">Proyectos destacados</h2><a class="enlace-destacado"
+            href="#/portafolio">Ver portafolio completo <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="resumen-proyectos">
+          <article class="proyecto-resumen">
+            <img src="assets/img/portafolio/brand-flow.png" width="1280" height="720"
+              alt="Presentación del proyecto Brand Flow" loading="lazy" decoding="async">
+            <div>
+              <p class="proyecto-tipo">Proyecto propio</p>
+              <h3>Brand Flow</h3>
+              <p>Aplicación web progresiva para nuestra agencia, con cotizador, funcionamiento offline y notificaciones
+                Push.</p>
+              <div class="etiquetas-proyecto">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>PWA</span>
+              </div>
+            </div>
+          </article>
+          <article class="proyecto-resumen">
+            <img src="assets/img/portafolio/palestino-events.png" width="1280" height="720"
+              alt="Presentación del proyecto Palestino Events" loading="lazy" decoding="async">
+            <div>
+              <p class="proyecto-tipo">Proyecto académico</p>
+              <h3>Palestino Events</h3>
+              <p>Desarrollo de un sitio web y propuesta de identidad visual para una productora de eventos.</p>
+              <div class="etiquetas-proyecto"><span>HTML</span><span>CSS</span><span>Identidad visual</span></div>
+            </div>
+          </article>
+          <article class="proyecto-resumen">
+            <img src="assets/img/portafolio/the-last-defense.webp" width="1280" height="720"
+              alt="Presentación del proyecto The Last Defense" loading="lazy" decoding="async">
+            <div>
+              <p class="proyecto-tipo">Proyecto académico</p>
+              <h3>The Last Defense</h3>
+              <p>Diseño artístico de personajes, enemigos y escenarios para un videojuego 2D.</p>
+              <div class="etiquetas-proyecto"><span>Diseño 2D</span><span>Pixel Art</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="inicio-contacto" aria-labelledby="inicio-cta">
+        <div>
+          <h2 id="inicio-cta">¿Hacemos crecer tu negocio?</h2>
+          <p>Conversemos sobre tu idea y llevémosla al siguiente nivel.</p>
+        </div>
+        <a class="boton boton-primario" href="#/contacto">Contáctanos <span aria-hidden="true">→</span></a>
+      </section>
+    </section>
+    <section data-view="servicios" class="servicios" hidden>
+      <div class="servicios-intro">
+        <p class="etiqueta">NUESTROS SERVICIOS</p>
+        <h1>Soluciones digitales para<br class="servicios-salto"> <span>hacer crecer tu marca.</span></h1>
+        <p>Combinamos estrategia, creatividad y tecnología para desarrollar soluciones digitales, fortalecer marcas y
+          crear experiencias interactivas.</p>
+      </div>
+      <div class="catalogo-servicios">
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/target.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Consultoría digital</h2>
+            <p>Analizamos tus necesidades y oportunidades para definir estrategias digitales, optimizar procesos y
+              elegir soluciones tecnológicas acordes con los objetivos de tu negocio.</p>
+          </div>
+        </article>
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/code-xml.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Desarrollo web</h2>
+            <p>Diseñamos y desarrollamos sitios web responsivos y aplicaciones web progresivas (PWA), priorizando la
+              usabilidad, el rendimiento y la experiencia del usuario.</p>
+          </div>
+        </article>
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/chart-no-axes-combined.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Analítica de datos y diseño de dashboards</h2>
+            <p>Transformamos datos en visualizaciones y dashboards interactivos que permiten identificar tendencias,
+              monitorear indicadores y facilitar la toma de decisiones.</p>
+          </div>
+        </article>
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/gamepad-2.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Desarrollo de videojuegos 2D/3D</h2>
+            <p>Creamos videojuegos en 2D y 3D, integrando mecánicas de juego, programación, diseño visual e interacción
+              según las necesidades de cada proyecto.</p>
+          </div>
+        </article>
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/fingerprint-pattern.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Diseño de marca</h2>
+            <p>Desarrollamos identidades visuales mediante logotipos, paletas cromáticas, tipografías y lineamientos
+              gráficos que reflejan la personalidad de tu marca.</p>
+          </div>
+        </article>
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/megaphone.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Manejo de redes sociales</h2>
+            <p>Planificamos y gestionamos la presencia de tu marca en redes sociales mediante estrategias de
+              comunicación, calendarios de publicaciones y seguimiento de resultados.</p>
+          </div>
+        </article>
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/box.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Modelado 3D</h2>
+            <p>Diseñamos modelos tridimensionales de objetos, personajes y escenarios para proyectos visuales,
+              videojuegos, presentaciones y experiencias digitales.</p>
+          </div>
+        </article>
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/rectangle-goggles.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Desarrollo de entornos virtuales RV/RA</h2>
+            <p>Desarrollamos entornos y experiencias de realidad virtual (RV) y realidad aumentada (RA) que integran
+              elementos digitales e interacción para diferentes aplicaciones.</p>
+          </div>
+        </article>
+        <article class="servicio-detalle">
+          <img class="icono-servicio" src="assets/svg/circle-play.svg" alt="" width="48" height="48">
+          <div>
+            <h2>Creación de contenido</h2>
+            <p>Creamos piezas gráficas y audiovisuales, como imágenes, videos y materiales digitales, adaptadas a los
+              objetivos de comunicación y a la identidad de tu marca.</p>
+          </div>
+        </article>
+      </div>
+      <section class="inicio-contacto" aria-labelledby="servicios-cta">
+        <div>
+          <h2 id="servicios-cta">¿Listo para impulsar tu negocio?</h2>
+          <p>Hablemos sobre tus objetivos y encontremos la mejor solución digital para ti.</p>
+        </div>
+        <a class="boton boton-primario" href="#/contacto">Contáctanos <span aria-hidden="true">→</span></a>
+      </section>
+    </section>
+    <section data-view="portafolio" class="portafolio" hidden>
+      <div class="servicios-intro">
+        <p class="etiqueta">NUESTRO PORTAFOLIO</p>
+        <h1>Proyectos que <span>hablan por nosotros.</span></h1>
+        <p>Explora nuestros proyectos propios y académicos, donde aplicamos creatividad, diseño y tecnología.</p>
+      </div>
+      <div class="catalogo-proyectos">
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/brand-flow.png" width="1280" height="720"
+            alt="Presentación del proyecto Brand Flow" loading="lazy" decoding="async">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto propio</p>
+            <h2>Brand Flow</h2>
+            <p>Aplicación web progresiva para nuestra agencia, con cotizador, funcionamiento offline y notificaciones
+              Push.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>MySQL</span><span>PWA</span>
+            </div>
+          </div>
+        </article>
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/palestino-events.png" width="1280" height="720"
+            alt="Presentación del proyecto Palestino Events" loading="lazy" decoding="async">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto académico</p>
+            <h2>Palestino Events</h2>
+            <p>Desarrollo de un sitio web y propuesta de identidad visual para una productora de eventos.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto"><span>HTML</span><span>CSS</span><span>Identidad visual</span></div>
+          </div>
+        </article>
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/disenalum.png" width="1280" height="720"
+            alt="Presentación del proyecto Diseñalum" loading="lazy" decoding="async">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto académico</p>
+            <h2>Diseñalum</h2>
+            <p>Plataforma web para presentar productos y servicios de cancelería, vidrios y aluminio.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto"><span>WordPress</span><span>WooCommerce</span></div>
+          </div>
+        </article>
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/the-last-defense.webp" width="1280" height="720"
+            alt="Presentación del proyecto The Last Defense" loading="lazy" decoding="async">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto académico</p>
+            <h2>The Last Defense</h2>
+            <p>Diseño artístico de personajes, enemigos y escenarios para un videojuego 2D.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto"><span>Diseño 2D</span><span>Pixel Art</span></div>
+          </div>
+        </article>
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/videojuego-3d.webp" width="1280" height="720"
+            alt="Presentación del proyecto Videojuego 3D" loading="lazy" decoding="async">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto académico</p>
+            <h2>Videojuego 3D</h2>
+            <p>Prototipo de videojuego tridimensional con personaje e interacción en un entorno virtual.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto"><span>Unity</span><span>3D</span></div>
+          </div>
+        </article>
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/realidad-virtual.webp" width="1280" height="720"
+            alt="Presentación del proyecto Entorno de RV" loading="lazy" decoding="async">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto académico</p>
+            <h2>Entorno de RV</h2>
+            <p>Prototipo de entorno virtual para visualizar espacios y elementos arquitectónicos.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto"><span>Realidad virtual</span><span>3D</span></div>
+          </div>
+        </article>
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/mascota-3d.webp" width="1280" height="720"
+            alt="Presentación del proyecto Mascota corporativa" loading="lazy" decoding="async">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto académico</p>
+            <h2>Mascota corporativa</h2>
+            <p>Modelado de un personaje tridimensional inspirado en la identidad de Diseñalum.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto"><span>Blender</span><span>Modelado 3D</span></div>
+          </div>
+        </article>
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/modelado-3d.webp" width="1280" height="720"
+            alt="Presentación del proyecto Modelado 3D" loading="lazy" decoding="async">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto académico</p>
+            <h2>Modelado 3D</h2>
+            <p>Diseño y modelado de un personaje de gato para una composición audiovisual.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto"><span>Modelado 3D</span></div>
+          </div>
+        </article>
+        <article class="proyecto-detalle">
+          <img src="assets/img/portafolio/dashboard-ia.webp" width="1280" height="720"
+            alt="Dashboard de inteligencia artificial y análisis de datos empresariales" loading="lazy">
+          <div class="proyecto-contenido">
+            <p class="proyecto-tipo">Proyecto académico</p>
+            <h2>Dashboard: IAs-en Analisis de Datos Empresariales</h2>
+            <p>Proyecto de visualización y análisis de datos empresariales enfocado en las herramientas de inteligencia
+              artificial. Presenta información mediante dashboards para facilitar su interpretación y análisis.</p>
+            <p class="tecnologias-label">Tecnologías y áreas</p>
+            <div class="etiquetas-proyecto"><span>Power BI</span><span>Analítica de datos</span><span>Visualización de
+                datos</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section data-view="nosotros" class="nosotros" hidden>
+      <div class="nosotros-intro">
+        <div class="servicios-intro">
+          <p class="etiqueta">¿QUIÉNES SOMOS?</p>
+          <h1>Conoce al equipo detrás de <span>Brand Flow.</span></h1>
+          <p>Somos Brand Flow, un estudio creativo y tecnológico que combina estrategia, diseño e innovación para
+            transformar ideas en soluciones digitales.</p>
+          <p>Nuestro equipo multidisciplinario desarrolla proyectos de desarrollo web, analítica de datos, identidad
+            visual, videojuegos y experiencias inmersivas, buscando conectar la creatividad con la tecnología para
+            generar valor.</p>
+        </div>
+      </div>
+      <section aria-labelledby="equipo-titulo">
+        <h2 class="titulo-seccion" id="equipo-titulo">Nuestro equipo fundador</h2>
+        <!-- Equipo fundador: avatares y perfiles aprobados. -->
+        <div class="equipo-grid">
+          <article class="equipo-perfil">
+            <img src="assets/img/Edu-avatar.webp" width="600" height="600" alt="" loading="lazy">
+            <h3>José Eduardo Sánchez Álvarez</h3>
+            <p class="equipo-rol">Desarrollo web e innovación tecnológica</p>
+            <p class="equipo-bio">Apasionado por el desarrollo de soluciones que combinan tecnología y creatividad. Su
+              interés se centra en la creación de aplicaciones web, videojuegos y la exploración de nuevas tecnologías
+              que permitan optimizar procesos y desarrollar experiencias digitales innovadoras.</p>
+            <p class="equipo-herramientas-label">Tecnologías y herramientas</p>
+            <div class="etiquetas-proyecto">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>WordPress</span><span>Unity</span><span>Power
+                BI</span><span>PHP</span><span>Blender</span></div>
+          </article>
+          <article class="equipo-perfil">
+            <img src="assets/img/Uzi-avatar.webp" width="600" height="600" alt="" loading="lazy">
+            <h3>Uziel Cante Calderón</h3>
+            <p class="equipo-rol">Desarrollo web y analítica de datos</p>
+            <p class="equipo-bio">Enfocado en la creación de plataformas web funcionales que ofrezcan una experiencia
+              profesional e intuitiva a los usuarios. Complementa sus habilidades tecnológicas con el diseño de
+              dashboards interactivos orientados al análisis de información y la toma de decisiones.</p>
+            <p class="equipo-herramientas-label">Tecnologías y herramientas</p>
+            <div class="etiquetas-proyecto"><span>HTML</span><span>CSS</span><span>Yii
+                Framework</span><span>WordPress</span><span>PWA</span><span>Power BI</span><span>MySQL</span></div>
+          </article>
+          <article class="equipo-perfil">
+            <img src="assets/img/Irving-avatar.webp" width="600" height="600" alt="" loading="lazy">
+            <h3>Irving Gabriel Pérez Rodríguez</h3>
+            <p class="equipo-rol">Analítica de datos y desarrollo de videojuegos</p>
+            <p class="equipo-bio">Interesado en el procesamiento, depuración y análisis de datos para transformar
+              información en conocimiento útil. Combina su enfoque analítico con el desarrollo de videojuegos,
+              explorando herramientas de programación, diseño y creación de experiencias interactivas.</p>
+            <p class="equipo-herramientas-label">Tecnologías y herramientas</p>
+            <div class="etiquetas-proyecto"><span>Power
+                BI</span><span>Unity</span><span>Blender</span><span>Godot</span></div>
+          </article>
+          <article class="equipo-perfil">
+            <img src="assets/img/emi-avatar.webp" width="600" height="600" alt="" loading="lazy">
+            <h3>Emilio Flores Pelcastre</h3>
+            <p class="equipo-rol">Diseño multimedia y tecnologías inmersivas</p>
+            <p class="equipo-bio">Apasionado por la creación de contenido dinámico, el modelado tridimensional y la
+              producción audiovisual. Su enfoque integra el diseño multimedia, las campañas de marketing y la creación
+              de experiencias de realidad virtual y aumentada para desarrollar propuestas visuales atractivas.</p>
+            <p class="equipo-herramientas-label">Tecnologías y herramientas</p>
+            <div class="etiquetas-proyecto"><span>Blender</span><span>Unity</span><span>C#</span><span>Adobe Creative
+                Suite</span></div>
+          </article>
+        </div>
+      </section>
+    </section>
+    <section data-view="contacto" class="contacto" hidden>
+      <div class="servicios-intro">
+        <p class="etiqueta">CONTÁCTANOS</p>
+        <h1>Hablemos de tu <span>proyecto.</span></h1>
+        <p>Cuéntanos tu idea y encontremos juntos la mejor solución digital.</p>
+      </div>
+      <div class="contacto-grid">
+        <form class="tarjeta contacto-form" id="formContacto" aria-labelledby="contacto-titulo">
+          <h2 id="contacto-titulo">Envíanos un mensaje</h2>
+          <p class="contacto-ayuda">Todos los campos son obligatorios.</p>
+          <div class="contacto-campo">
+            <label for="contactoNombre">Nombre completo *</label>
+            <input id="contactoNombre" name="nombre" type="text" autocomplete="name" placeholder="Ingresa tu nombre"
+              required maxlength="120">
+          </div>
+          <div class="contacto-campo">
+            <label for="contactoCorreo">Correo electrónico *</label>
+            <input id="contactoCorreo" name="correo" type="email" autocomplete="email" placeholder="ejemplo@correo.com"
+              required maxlength="254">
+          </div>
+          <div class="contacto-campo">
+            <label for="contactoServicio">Servicio de interés *</label>
+            <select id="contactoServicio" name="servicio" required>
+              <option value="" selected disabled>Selecciona un servicio</option>
+              <option value="consultoria">Consultoría digital</option>
+              <option value="web">Desarrollo web</option>
+              <option value="analitica">Analítica de datos y diseño de dashboards</option>
+              <option value="videojuegos">Desarrollo de videojuegos 2D/3D</option>
+              <option value="branding">Diseño de marca</option>
+              <option value="redes_sociales">Manejo de redes sociales</option>
+              <option value="modelado3d">Modelado 3D</option>
+              <option value="rvra">Desarrollo de entornos virtuales RV/RA</option>
+              <option value="contenido">Creación de contenido</option>
+            </select>
+          </div>
+          <div class="contacto-campo">
+            <label for="contactoMensaje">Mensaje *</label>
+            <textarea id="contactoMensaje" name="mensaje" rows="5" maxlength="2000"
+              placeholder="Cuéntanos sobre tu proyecto..." required></textarea>
+          </div>
+          <button class="boton contacto-enviar" type="submit" disabled id="contactoEnviar"><svg viewBox="0 0 24 24"
+              width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="m22 2-7 20-4-9-9-4 20-7ZM22 2 11 13" />
+            </svg> Enviar mensaje</button>
+          <p class="contacto-estado" id="contactoEstado" role="status">Necesitas conexión a Internet para enviar tu
+            mensaje.</p>
+        </form>
+        <aside class="contacto-info" aria-label="Información de contacto">
+          <!-- Datos de contacto de la agencia. -->
+          <article class="contacto-dato">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.9v3a2 2 0 0 1-2.2 2A18 18 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3a2 2 0 0 1-.6 2l-1.3 1.3a14 14 0 0 0 6.2 6.2l1.3-1.3a2 2 0 0 1 2-.6l3 .6a2 2 0 0 1 1.7 2Z" />
+            </svg>
+            <div>
+              <h2>Teléfonos</h2>
+              <ul class="contacto-telefonos">
+                <li><a href="tel:+522481082583">+52 248 108 2583</a></li>
+                <li><a href="tel:+522482279543">+52 248 227 9543</a></li>
+                <li><a href="tel:+522462201711">+52 246 220 1711</a></li>
+                <li><a href="tel:+522481034967">+52 248 103 4967</a></li>
+              </ul>
+            </div>
+          </article>
+          <article class="contacto-dato">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.7"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m2 6 10 8L22 6" />
+            </svg>
+            <div>
+              <h2>Correo electrónico</h2>
+              <p><a href="mailto:flowb239@gmail.com">flowb239@gmail.com</a></p>
+            </div>
+          </article>
+        </aside>
+      </div>
+    </section>
+    <section data-view="cotizador" class="cotizador" hidden>
+      <div class="servicios-intro">
+        <p class="etiqueta">COTIZADOR</p>
+        <h1>Cotiza tu proyecto <span>digital.</span></h1>
+        <p>Selecciona los servicios que necesitas y obtén un costo estimado para tu negocio.</p>
+      </div>
+      <form id="formCotizacion" class="cotizador-grid">
+        <div class="tarjeta contacto-form">
+          <h2>Datos del proyecto</h2>
+          <div class="contacto-campo"><label for="cliente">Nombre completo *</label><input id="cliente" name="cliente"
+              autocomplete="name" required maxlength="80" placeholder="Ingresa tu nombre"></div>
+          <div class="contacto-campo"><label for="negocio">Nombre del negocio *</label><input id="negocio"
+              name="negocio" autocomplete="organization" required maxlength="100" placeholder="Nombre de tu negocio">
+          </div>
+          <fieldset class="cotizador-servicios">
+            <legend>Selecciona tus servicios *</legend>
+            <!-- Los precios se definen en cotizador.js; el servidor deberá validar el mismo catálogo. -->
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="consultoria"><span>Consultoría
+                digital</span><strong data-precio="consultoria">—</strong></label>
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="web"><span>Desarrollo
+                web</span><strong data-precio="web">—</strong></label>
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="analitica"><span>Analítica de
+                datos y diseño de dashboards</span><strong data-precio="analitica">—</strong></label>
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="videojuegos"><span>Desarrollo
+                de videojuegos 2D/3D</span><strong data-precio="videojuegos">—</strong></label>
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="branding"><span>Diseño de
+                marca</span><strong data-precio="branding">—</strong></label>
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="redes_sociales"><span>Manejo
+                de redes sociales</span><strong data-precio="redes_sociales">—</strong></label>
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="modelado3d"><span>Modelado
+                3D</span><strong data-precio="modelado3d">—</strong></label>
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="rvra"><span>Desarrollo de
+                entornos virtuales RV/RA</span><strong data-precio="rvra">—</strong></label>
+            <label class="cotizador-opcion"><input type="checkbox" name="servicio" value="contenido"><span>Creación de
+                contenido</span><strong data-precio="contenido">—</strong></label>
+          </fieldset>
+          <div class="contacto-campo"><label for="descripcion">Descripción del proyecto (opcional)</label><textarea
+              id="descripcion" name="descripcion" rows="4" maxlength="1000"
+              placeholder="Cuéntanos sobre tu proyecto..."></textarea></div>
+        </div>
+        <aside class="cotizador-resumen" aria-labelledby="cotizador-titulo">
+          <h2 id="cotizador-titulo">Tu cotización</h2>
+          <ul id="cotizadorLista" class="cotizador-lista">
+            <li>Ningún servicio seleccionado.</li>
+          </ul>
+          <div class="cotizador-total" aria-live="polite">
+            <p id="cotizadorCantidad">0 servicios seleccionados</p>
+            <p>Servicios de pago único</p><output id="cotizadorPagoUnico">$0 MXN</output>
+            <p>Servicios mensuales</p><output id="cotizadorMensual">$0 MXN/mes</output>
+            <p>Inversión inicial estimada (incluye el primer mes, si aplica)</p>
+            <output id="cotizadorTotal">$0 MXN</output>
+          </div>
+          <p class="contacto-ayuda">Precios base orientativos. El importe definitivo depende del alcance y complejidad
+            del proyecto. La gestión de redes sociales se cobra mensualmente; la inversión inicial incluye únicamente el
+            primer mes.</p>
+          <button id="cotizadorEnviar" type="submit" class="boton boton-primario" disabled>Solicitar cotización <span
+              aria-hidden="true">→</span></button>
+          <p id="cotizadorEstado" class="contacto-estado" role="status">Las solicitudes se guardan localmente antes de
+            enviarse.</p>
+          <p id="cotizadorCola" class="contacto-ayuda" role="status"></p>
+          <button id="cotizadorReintentar" type="button" class="boton boton-secundario" hidden>Reintentar envío</button>
+        </aside>
+      </form>
+    </section>
+    <noscript>
+      <p>Activa JavaScript para navegar entre las vistas.</p>
+    </noscript>
+  </main>
+  <footer class="pie">
+    <div class="contenedor pie-base">
+      <div class="pie-marca">
+        <a class="marca" href="#/inicio" aria-label="Brand Flow, inicio"><img class="marca-logo"
+            src="assets/img/logo.svg" alt="Brand Flow"></a>
+        <p>Ideas que fluyen. Marcas que crecen.</p>
+      </div>
+      <nav class="pie-enlaces" aria-label="Navegación del pie de página">
+        <h2>Explora</h2>
+        <a href="#/inicio" data-route="inicio">Inicio</a>
+        <a href="#/servicios" data-route="servicios">Servicios</a>
+        <a href="#/portafolio" data-route="portafolio">Portafolio</a>
+        <a href="#/nosotros" data-route="nosotros">¿Quiénes somos?</a>
+        <a href="#/contacto" data-route="contacto">Contáctanos</a>
+      </nav>
+      <div class="pie-app">
+        <h2>Brand Flow App</h2>
+        <!-- Se habilitarán cuando se integre la PWA. -->
+        <button class="boton boton-primario" id="instalarApp" type="button"><svg viewBox="0 0 24 24" width="20"
+            height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" />
+          </svg> Instalar aplicación</button>
+        <button class="boton boton-secundario" id="activarNotificaciones" type="button" disabled><svg
+            viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12a2 2 0 0 0 4 0" />
+          </svg> <span id="textoPush">Activar notificaciones</span></button>
+        <p class="pendiente" id="estadoInstalacion" role="status" aria-live="polite"></p>
+        <p class="pendiente" id="estadoApp" role="status" aria-live="polite">Comprobando notificaciones…</p>
+      </div>
+    </div>
+    <div class="contenedor pie-legal"><span>© 2026 Brand Flow · Creative & Tech Studio</span><a
+        href="privacidad.html">Aviso de privacidad</a></div>
+  </footer>
+</body>
+
+</html>
